@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Protege+ — Projeto Direito 4.0</title>
+  <meta name="description" content="Protótipo de site para apresentar projeto 'Protege+' — guia digital de direitos das mulheres em situação de violência." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#ec4899; --muted:#9aa3b2; --glass: rgba(255,255,255,0.03);
+      --radius:14px; --maxw:1000px; --pad:20px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:linear-gradient(180deg,#071028 0%, #071827 60%); color:#e6eef6; -webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--maxw); margin:28px auto; padding:18px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px}
+    .hero{background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent); padding:28px;border-radius:var(--radius);display:flex;gap:20px;align-items:center;margin-top:18px}
+    .hero-left{flex:1}
+    .cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;text-decoration:none}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .card{background:var(--card);padding:16px;border-radius:12px}
+    section{margin-top:20px}
+    h2{margin:0 0 8px}
+    .cols{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .paper{background:var(--glass);padding:14px;border-radius:12px}
+    footer{margin-top:30px;padding:12px;color:var(--muted);text-align:center}
+
+    /* Chat */
+    .chat-window{background:#071427;border-radius:12px;padding:12px;height:420px;display:flex;flex-direction:column}
+    .messages{flex:1;overflow:auto;padding-right:6px;display:flex;flex-direction:column;gap:10px}
+    .msg{max-width:78%;padding:10px;border-radius:12px}
+    .msg.user{background:#362045;margin-left:auto;border-bottom-right-radius:4px}
+    .msg.bot{background:#402048;border-bottom-left-radius:4px}
+    .chat-form{display:flex;gap:8px;margin-top:10px}
+    input[type=text]{flex:1;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    button{background:var(--accent);border:none;padding:10px 14px;border-radius:10px;color:#fff;font-weight:700}
+
+    /* Responsiveness */
+    @media (max-width:900px){.cards{grid-template-columns:1fr} .cols{grid-template-columns:1fr} header{flex-direction:column;align-items:flex-start} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">P+</div>
+        <div>
+          <h1>Protege+</h1>
+          <p class="lead">Guia digital de direitos das mulheres em situação de violência — protótipo</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#demo">Demonstração</a>
+        <a href="#riscos">Riscos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-left">
+        <h2>Informação e apoio para mulheres</h2>
+        <p class="lead">Respostas rápidas, linguagem acessível e orientação prática sobre medidas protetivas, denúncia e canais de acolhimento.</p>
+        <div style="margin-top:12px">
+          <a class="cta" href="#demo">Testar a demonstração</a>
+        </div>
+
+        <div class="cards" style="margin-top:18px">
+          <div class="card">
+            <strong>Objetivo</strong>
+            <p class="lead" style="margin:8px 0 0">Oferecer apoio jurídico básico e orientação sobre violência doméstica.</p>
+          </div>
+          <div class="card">
+            <strong>Público-alvo</strong>
+            <p class="lead" style="margin:8px 0 0">Mulheres em situação de violência doméstica, familiar ou sexual.</p>
+          </div>
+          <div class="card">
+            <strong>Formato</strong>
+            <p class="lead" style="margin:8px 0 0">Site informativo + chatbot protótipo, com dicas e canais de denúncia.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="width:360px">
+        <div class="paper">
+          <strong>Conteúdo jurídico</strong>
+          <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted)">
+            <li>Lei Maria da Penha (Lei nº 11.340/2006)</li>
+            <li>Constituição Federal</li>
+            <li>Código Penal (crimes contra a mulher)</li>
+            <li>LGPD (proteção de dados)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <section id="sobre">
+      <div class="cols">
+        <div>
+          <h2>Sobre o projeto</h2>
+          <p>"Protege+" é um protótipo pensado para fortalecer a cidadania e o acesso à justiça para mulheres em situação de violência. Ele traduz a Lei Maria da Penha e outras normas em linguagem simples, orientando como buscar ajuda e denunciar.</p>
+
+          <h3 style="margin-top:14px">Problema identificado</h3>
+          <p class="lead">Muitas mulheres desconhecem seus direitos, não sabem como pedir medidas protetivas ou têm medo de procurar ajuda. A burocracia e a linguagem técnica dificultam ainda mais o acesso.</p>
+
+          <h3 style="margin-top:14px">Solução proposta</h3>
+          <p class="lead">Um site institucional seguro, com informações práticas, exemplos e um chatbot protótipo que responde dúvidas sobre medidas protetivas, canais de denúncia e direitos previstos em lei.</p>
+        </div>
+
+        <aside class="paper">
+          <strong>Resumo rápido</strong>
+          <p class="lead">Este protótipo serve como: apresentação acadêmica; demonstração de viabilidade; base para futuros aplicativos de apoio seguro.</p>
+          <p style="margin-top:8px;color:var(--muted)">Dica: sempre destacar que a ferramenta não substitui apoio jurídico ou psicológico presencial.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="demo">
+      <h2>Demonstração — Chat protótipo</h2>
+      <p class="lead">Exemplo simples de interação. Este chat é local (simulado). Para uso real com IA, é necessária integração server-side com API e medidas de proteção de dados.</p>
+
+      <div class="cols" style="align-items:start">
+        <div>
+          <div class="chat-window">
+            <div id="messages" class="messages" aria-live="polite"></div>
+            <form id="chat-form" class="chat-form" onsubmit="return false;">
+              <input id="q" type="text" placeholder="Pergunte algo (ex.: Como pedir medida protetiva?)" />
+              <button id="send">Enviar</button>
+            </form>
+          </div>
+
+          <p style="margin-top:8px;color:var(--muted)">Exemplo de prompt base do bot: <em>"Responda em até 3 frases, linguagem simples, cite o artigo/lei quando possível e conclua com orientação prática. Não substitua atendimento jurídico."</em></p>
+        </div>
+
+        <aside class="paper">
+          <strong>Como integrar com IA (resumo técnico)</strong>
+          <ol style="margin:8px 0 0;padding-left:18px;color:var(--muted)">
+            <li>Criar endpoint seguro que se conecta à API da OpenAI.</li>
+            <li>Configurar prompts para foco na Lei Maria da Penha e canais de denúncia.</li>
+            <li>Manter total sigilo de dados (LGPD).</li>
+            <li>Adicionar aviso: "Ferramenta de apoio, não substitui advogado ou psicólogo".</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section id="riscos">
+      <h2>Riscos e limitações</h2>
+      <ul style="color:var(--muted)">
+        <li>Risco de acesso indevido ao dispositivo pela pessoa agressora.</li>
+        <li>Respostas simplificadas podem não cobrir casos complexos.</li>
+        <li>Proteção de dados sensíveis deve ser prioridade.</li>
+        <li>Não substitui apoio jurídico, psicológico ou policial.</li>
+      </ul>
+    </section>
+
+    <section id="contato">
+      <h2>Conclusão e próximos passos</h2>
+      <p>O protótipo visa demonstrar como tecnologia pode apoiar mulheres em situação de violência. Próximos passos incluem: testes de usabilidade, integração com canais de denúncia oficiais e reforço em segurança digital.</p>
+
+      <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="cta" href="#">Baixar protótipo (HTML)</a>
+        <a class="cta" href="#">Publicar no GitHub Pages</a>
+      </div>
+
+      <footer style="margin-top:18px" id="contato">
+        <p>Este é um protótipo educacional. Para situações de emergência, ligue <strong>190</strong> (Polícia Militar) ou <strong>180</strong> (Central de Atendimento à Mulher).</p>
+      </footer>
+    </section>
+
+  </div>
+
+  <script>
+    // Chat simulation logic — local-only.
+    const messages = document.getElementById('messages');
+    const form = document.getElementById('chat-form');
+    const input = document.getElementById('q');
+
+    const canned = [
+      {q: 'medida protetiva', a: 'Você pode pedir medida protetiva na delegacia da mulher, pelo Ministério Público ou pela Defensoria Pública. Ligue 180 para orientação imediata.'},
+      {q: 'denúncia', a: 'Denúncias podem ser feitas pelo número 180, em delegacias da mulher ou pelo aplicativo Direitos Humanos Brasil.'},
+      {q: 'agressor', a: 'Em caso de risco imediato, ligue 190. A lei garante medidas urgentes para afastar o agressor.'}
+    ];
+
+    function appendMsg(text, who='bot'){
+      const el = document.createElement('div');
+      el.className = 'msg ' + (who==='user' ? 'user' : 'bot');
+      el.textContent = text;
+      messages.appendChild(el);
+      messages.scrollTop = messages.scrollHeight;
+    }
+
+    form.addEventListener('submit', e=>{
+      e.preventDefault();
+      const v = input.value.trim();
+      if(!v) return;
+      appendMsg(v,'user');
+      input.value='';
+      // simple matching
+      const found = canned.find(c => v.toLowerCase().includes(c.q));
+      setTimeout(()=>{
+        if(found) appendMsg(found.a,'bot');
+        else appendMsg('Ainda não sei responder a isso. Ex.: pergunte sobre "medida protetiva", "denúncia" ou "agressor".','bot');
+      },600 + Math.random()*600);
+    });
+
+    appendMsg('Olá! Este é um protótipo de apoio. Para emergência, ligue 190. Pergunte algo, ex.: "Como pedir medida protetiva?"');
+  </script>
+</body>
+</html>
